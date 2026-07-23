@@ -210,8 +210,6 @@ This project is licensed under the MIT License.
 
 **Tanish**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
 
 ---
 
